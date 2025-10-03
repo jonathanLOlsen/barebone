@@ -1,0 +1,50 @@
+PS C:\Users\Jonathan Olsen\Desktop\cs\barebone> & ".\.venv\Scripts\python.exe" ".\chat_cli.py"
+Barebone Chat (type 'exit' to quit)
+> what files do i have
+Result from list_files: [".venv","chat_cli.py","controller_core.py","filelist.py","llm_adapter_ollama.py","mcp_client.py","__pycache__"]
+> how are you
+I'm just a language model, so I don't have feelings or emotions like humans do. However, I'm functioning properly and ready to help with any questions or tasks you may have! How can I assist you today?
+> so my mom asked me to make a list of things to do over the summer
+Summer is a great time to get creative and have fun. Here are some ideas for activities you could consider adding to your list:
+
+**Outdoor Activities**
+
+1. Go on a hike or nature walk
+2. Have a picnic in a park or by a lake
+3. Ride a bike or scooter around the neighborhood
+4. Swim at a pool or beach
+5. Plant flowers or a garden
+
+**Creative Pursuits**
+
+1. Learn a new craft, like painting or knitting
+2. Start a journal or scrapbook
+3. Write a story or create a comic book
+4. Take photos of nature or your daily life
+5. Make music or practice an instrument
+
+**Social Activities**
+
+1. Host a BBQ or potluck dinner with friends and family
+2. Attend outdoor concerts or festivals
+3. Join a sports team or club (e.g., soccer, basketball, etc.)
+4. Volunteer at a local animal shelter or community organization
+5. Take a class or workshop to learn a new skill
+
+**Personal Projects**
+
+1. Read a book or start a new series
+2. Learn a new language using an app or online course
+3. Start a savings account or budget for the future
+4. Plan a trip or vacation (even just locally)
+5. Create a vision board or set goals for the year
+
+**Other Ideas**
+
+1. Have a movie marathon or game night with friends and family
+2. Learn to cook a new recipe or try a new cuisine
+3. Take care of a pet or start a small animal project (e.g., beekeeping, etc.)
+4. Start a blog or YouTube channel (if you're feeling adventurous!)
+5. Simply relax and enjoy the sunshine – take time for self-care!
+
+Remember, this is just to get you started! What are some things that you're interested in doing over the summer?
